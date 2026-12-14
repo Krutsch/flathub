@@ -1,7 +1,7 @@
 [
   {
-    "url": "https://krutsch.github.io/irohdrop-packages/apt/pool/main/amd64/irohdrop_1.0.4_amd64.deb",
-    "sha256": "7e8d58bf8b1e2dc33560eb607d8513138ff4b965b5b8d8bd60fb767bfb4e37e1",
+    "url": "https://krutsch.github.io/irohdrop-packages/apt/pool/main/amd64/irohdrop_1.0.5_amd64.deb",
+    "sha256": "fa48827dcd27029dccd88470326a5bd26a684e6b11a0591dd90a789e5ab0116c",
     "type": "file",
     "only-arches": [
       "x86_64"
@@ -9,8 +9,8 @@
     "dest-filename": "irohdrop.deb"
   },
   {
-    "url": "https://krutsch.github.io/irohdrop-packages/apt/pool/main/arm64/irohdrop_1.0.4_arm64.deb",
-    "sha256": "09e935386b9a7d0f29daa71d5eb087f7cacadf31a07361e5f3fb90e84bdcc948",
+    "url": "https://krutsch.github.io/irohdrop-packages/apt/pool/main/arm64/irohdrop_1.0.5_arm64.deb",
+    "sha256": "5f93273b0caaf397397f14ff9beed14506d357e97fe9c48455fe19b1dc2aa1d4",
     "type": "file",
     "only-arches": [
       "aarch64"
